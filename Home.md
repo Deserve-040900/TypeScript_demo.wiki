@@ -18,6 +18,8 @@ Lợi ích về sự khắt khe của kiểu tĩnh là khi một biến được
 * Phiên bản mới nhất của WebStorm cũng hỗ trợ TypeScript
 * Và nhiều trình soạn thảo khác như Vim, Atom, Emacs …
 
+![image](https://user-images.githubusercontent.com/68209819/168724667-653f12d9-55da-4873-a3f9-e2fde35c2e2c.png)
+
 **TypeScript**
 https://www.tutorialspoint.com/typescript/typescript_operators.htm
 
