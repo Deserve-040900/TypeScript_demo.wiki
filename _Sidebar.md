@@ -1,1 +1,0 @@
-khao jai may
